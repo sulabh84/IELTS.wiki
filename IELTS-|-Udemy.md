@@ -15,7 +15,7 @@
 * Transcription program - otter.ai, Google docs [google voice typing] can convert voice to text which can be check what you are saying
 
 #### Anxiety 
-* youtube video - How to reprogram your mind [Dr. Joe Dispenza]
+* youtube video - How to reprogram your mind [Dr. Joe Dispenza] (https://www.youtube.com/watch?v=rXGDAq6FnXo)
 
 #### Vocab
 * sabotage - destroy, damage
