@@ -1,6 +1,16 @@
 
-
+#### Listening Tips
+* take the mock test and note down the wrong answers and check them again and again
+* when you are listing if you find new English word then note it down it will improve the vocabulary 
+* if you do not understand what person is speaking then check transcript after the mock test
 
 #### Writing Tips
 * Write the same essay again and again and improve 
 * use grammarly tool to check your errors 
+* outline essay questions
+
+#### Speaking Tips
+* speak English every day
+* listen and repeat good speakers - TED talks, watch English movies
+* Transcription program - otter.ai, Google docs [google voice typing] can convert voice to text which can be check what you are saying
+
