@@ -14,3 +14,9 @@
 * listen and repeat good speakers - TED talks, watch English movies
 * Transcription program - otter.ai, Google docs [google voice typing] can convert voice to text which can be check what you are saying
 
+
+
+#### Vocab
+* sabotage - destroy, damage
+* Anxiety - a feeling of worry, nervousness, unease about something with an uncertain outcome
+* 
