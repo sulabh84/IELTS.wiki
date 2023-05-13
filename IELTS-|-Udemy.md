@@ -19,4 +19,6 @@
 #### Vocab
 * sabotage - destroy, damage
 * Anxiety - a feeling of worry, nervousness, unease about something with an uncertain outcome
+* taut - stretched, pulled tight
+* procrastinate - delay, postpone action, pull off doing something
 * 
