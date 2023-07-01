@@ -22,3 +22,8 @@
 # Writing
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/2bbd20c7-9449-48aa-a528-640f1532f9a1)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/d0bd8802-a9e0-4651-ab1e-d2b9cad976a7)
+* Write only 50-60 words with only one full stop, no comma,no escalation mark
+* consider 7 key words/Nouns from the text 
+* first letter should be capital
+![image](https://github.com/sulabh84/IELTS/assets/31788288/97a65e9e-bb43-42d6-9bb4-48750041de3d)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/0106e2ec-fd72-4d09-a504-354df8a81c6f)
