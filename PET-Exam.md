@@ -20,4 +20,5 @@
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/6bd8f6b7-adbc-493c-83d8-65441cb04199)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/8e157a9a-e705-4e3d-b883-abe047ce8dcf)
 # Writing
-
+![image](https://github.com/sulabh84/IELTS/assets/31788288/2bbd20c7-9449-48aa-a528-640f1532f9a1)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/d0bd8802-a9e0-4651-ab1e-d2b9cad976a7)
