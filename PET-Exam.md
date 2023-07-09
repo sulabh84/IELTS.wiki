@@ -60,3 +60,5 @@ Listening and reading - 60-70%
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/40fe1725-64b4-499e-bf07-0ab1a108b041)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/caf4efe0-73ad-42a0-97f9-cb07644b69c8)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/c5207b42-4c01-4a38-a65d-a53a52d51caa)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/069c868b-3b94-45fe-8661-24039ba54b37)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/84b18efd-b71e-4282-b518-ea045e79f71b)
