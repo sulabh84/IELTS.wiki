@@ -65,3 +65,16 @@ Listening and reading - 60-70%
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/aee58400-eee0-43ea-b1e7-5915cba583d5)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/20197dc6-7e6e-45b6-b0cf-9d03b38dcdd9)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/7d53973f-7db2-427f-82cc-637c767641ce)
+# Listening
+![image](https://github.com/sulabh84/IELTS/assets/31788288/c59ef8d6-1b0c-4ddf-a226-f50fa4d943d3)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/98c66a93-2e23-446c-bf8f-6136d6ebee5f)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/038176fd-f4ca-4e06-a739-1e4b31d3e842)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/5a29d64f-a0ee-418d-b483-0aa405c5fbc3)
+* Above is Very Important 
+![image](https://github.com/sulabh84/IELTS/assets/31788288/bce0d7b7-8c57-44d1-aee5-551db58f0285)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/241a165f-2b9a-4078-8312-cafa00004703)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/d784ea17-880f-41de-823b-b8e4983fe2e6)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/8c963a57-783d-40cd-8c7c-acd4f79b3b42)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/5c91d9c6-625c-4a19-a90c-b25d13615b76)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/77866a48-0d68-4fc0-af7e-918c72a84f1a)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/ba3548fb-745e-4fb7-956a-67f3898ad30b)
