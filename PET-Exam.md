@@ -2,13 +2,13 @@
 [LanguageAcademy](https://www.youtube.com/watch?v=6WOv-BkFiYg)  
 [video](https://www.youtube.com/watch?v=nqIAJnxNslQ)
 [guidance](https://www.youtube.com/watch?v=aBvDOJl9K98)
-Bangalore LA support : +917652811911
+Bangalore LA support : +917652811911  
 
-Summarize wirting and essay - 20-30%
-Listening and writing - 70-80%
+Summarize writing and essay - 20-30%  
+Listening and reading - 60-70%  
 
 ***
-# Reading
+# Listening
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/1cfcb84c-bdef-40b0-b1a0-721d3619eb57)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/bba89d9b-19cb-40c1-993f-2076cf3d965d)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/ab53157c-9598-4399-a78b-7db641f50ccb)
@@ -38,3 +38,4 @@ Listening and writing - 70-80%
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/1f7446de-8a00-419a-ad75-b427850ef89b)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/b8f6f8f9-1479-435c-aa16-3fbea79009bc)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/dc110fde-c243-485e-afec-4c7d2047e54a)
+#Reading
