@@ -95,4 +95,14 @@ Listening and reading - 60-70%
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/28677db5-0921-4380-a47f-6ae626bd947d)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/2050b2b1-3646-485e-865e-677473637f82)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/bc55a758-ad78-4f3b-8173-10e4fa51e301)
-* Above one important
+* Above one important, get points i reading and listening
+* Average 4-5 wrong words. In worst case 7 words
+![image](https://github.com/sulabh84/IELTS/assets/31788288/63714256-501f-4b52-990f-e426bcecda91)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/aa40b8f3-6806-4803-b1ac-9a8b60470249)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/1fafe66f-88b1-4703-925d-5db24660d272)
+* Above is King of the exam
+* 3-4 such questions and will get point for each word where each answer might have 10 words
+* super scoring
+* possibly write initials in notes to make notes faster
+![image](https://github.com/sulabh84/IELTS/assets/31788288/ec617487-6058-4277-b062-d9b85dfdffb9)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/072d6db3-34dd-4a0a-8ea0-41d0128a5dc7)
