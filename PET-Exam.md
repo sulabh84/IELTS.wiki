@@ -4,6 +4,9 @@
 [guidance](https://www.youtube.com/watch?v=aBvDOJl9K98)
 Bangalore LA support : +917652811911
 
+Summarize wirting and essay - 20-30%
+Listening and writing - 70-80%
+
 ***
 # Reading
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/1cfcb84c-bdef-40b0-b1a0-721d3619eb57)
@@ -32,3 +35,6 @@ Bangalore LA support : +917652811911
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/0106e2ec-fd72-4d09-a504-354df8a81c6f)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/7855cfda-6a40-4c87-8a33-fb0fee7e343b)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/300b2573-b10a-40cb-9491-93ed1f4c7d72)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/1f7446de-8a00-419a-ad75-b427850ef89b)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/b8f6f8f9-1479-435c-aa16-3fbea79009bc)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/dc110fde-c243-485e-afec-4c7d2047e54a)
