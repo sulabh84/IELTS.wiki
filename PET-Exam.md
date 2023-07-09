@@ -106,3 +106,12 @@ Listening and reading - 60-70%
 * possibly write initials in notes to make notes faster
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/ec617487-6058-4277-b062-d9b85dfdffb9)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/072d6db3-34dd-4a0a-8ea0-41d0128a5dc7)
+# Tips and strategies
+![image](https://github.com/sulabh84/IELTS/assets/31788288/92de6d85-e6e3-4f09-b83c-df3523e3e370)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/ab1b21d3-2b8c-4d12-9061-f00ef24f4a1e)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/16a1b594-e805-4c00-ae21-ac99959baa63)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/9bdb0ead-cf9b-4e95-b72f-0028c0a9f79e)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/3ed17d98-1c71-4b22-8b45-0d18a300372f)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/687ae57f-922c-4f04-82b3-3e19a04949f6)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/83a9673e-2388-49de-8368-f23b3e474877)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/dc31c12f-4d07-4f1d-b314-a89918e04bfd)
