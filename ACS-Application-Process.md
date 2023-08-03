@@ -11,3 +11,11 @@
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/c95b7787-6333-4716-adaf-335e41e9fc65)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/df6354cb-0d16-4b08-9ffb-a24e0970b3bc)
 * if you submit salary slip and bank statement then date should match
+* attach company issued form-16, bank statement, all salary payslips, promotion/hike latter, offer letter, date of joining email, 
+![image](https://github.com/sulabh84/IELTS/assets/31788288/9f44ef2f-87d7-46e9-b40c-5673491ed14f)
+* Above is PF in india
+![image](https://github.com/sulabh84/IELTS/assets/31788288/fd598602-7015-429d-aeaf-09b38b4e3664)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/eae1846f-b042-4619-91d8-af4eda43ce9d)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/c4d74208-e6f7-4f72-bfb3-3d5c7f6cb10b)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/83ee7418-fb63-4239-a184-1cb07a3843dc)
+
