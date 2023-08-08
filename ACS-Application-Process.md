@@ -23,3 +23,7 @@
 
 * https://cdraustraliamigration.com/employment-reference-letter-for-acs-australia/
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/0d874526-1b05-42b5-8f3c-420e16dd4759)
+
+* https://www.cdrreportwriter.com/acs-employment-reference-letter-sample/
+![image](https://github.com/sulabh84/IELTS/assets/31788288/142a5ab5-c407-45dd-a185-437cf2562c06)
+
