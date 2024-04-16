@@ -9,3 +9,5 @@
 ## writing essay
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/6a90fb54-7c08-4da9-af0a-82900c20eaba)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/ea2bca87-dbea-4a62-b98e-70773561cda3)
+* 200 to 300 words 
+![image](https://github.com/sulabh84/IELTS/assets/31788288/c22a62ab-e691-48a4-b5bd-06b380c9d955)
