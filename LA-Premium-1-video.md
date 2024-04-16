@@ -9,3 +9,4 @@
 * Repeat 5-6 keywords
 * if difficult keywords then repeat same keywords
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/93364ac5-4828-41f6-8790-721b8715463f)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/9ea90d09-d3d7-40dd-a6a5-a82b11a97c86)
