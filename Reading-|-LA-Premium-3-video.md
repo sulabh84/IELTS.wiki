@@ -13,5 +13,7 @@
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/db77f3da-c610-49b8-8344-bd58e000154d)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/1a34e253-0aa8-467d-b957-e8a2b42eb6a0)
 * plural and plural. Exp: boys and girls, problems and concerns
+## Fill in the blanks (Drop Down menu)
+* Gives points in reading and writing. If score is low then this could be a reason
 
 
