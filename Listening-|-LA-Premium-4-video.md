@@ -13,3 +13,5 @@
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/b6d3eef5-b007-4146-8b0c-0fb2ac2dd832)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/820c5ed1-0950-42bb-8f9b-a0479506ca72)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/fef1826d-9c5b-4f44-8261-56e759801a66)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/412ae7f2-49c1-473d-838b-a42496db7602)
+* write down last few words and then check grammar/context to select right word
