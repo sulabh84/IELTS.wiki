@@ -9,3 +9,7 @@
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/5e5cb24d-36a7-4934-bcc5-59bf8f6c3790)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/6f18d9a2-6536-42ed-b4b2-052858241bb6)
 ![image](https://github.com/sulabh84/IELTS/assets/31788288/0b98f00e-a755-4f3c-9339-cb5c606e4bf1)
+* blank between two capital words then answer will be capital
+![image](https://github.com/sulabh84/IELTS/assets/31788288/b6d3eef5-b007-4146-8b0c-0fb2ac2dd832)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/820c5ed1-0950-42bb-8f9b-a0479506ca72)
+![image](https://github.com/sulabh84/IELTS/assets/31788288/fef1826d-9c5b-4f44-8261-56e759801a66)
